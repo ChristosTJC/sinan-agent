@@ -228,3 +228,7 @@ CI 会在 Ubuntu 22.04 上执行 lint、测试和 wheel 构建，并上传 `dist
 3. 注册到全局 `PlatformRegistry`。
 4. 添加知识库文档到 `board_knowledge/`。
 5. 为平台检测、命令生成和失败路径补测试。
+
+## 许可证
+
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)
